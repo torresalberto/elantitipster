@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Récord verificado — El Anti-Tipster</title>
+<meta name="description" content="63 picks de tipsters públicos de Liga MX auditados y calificados contra el resultado oficial: 35 aciertos, 28 fallos, -0,745 unidades.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050508;--ink:#f0f0f5;--muted:#8a8a96;--gold:#f5a623;--line:#1d1d26}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.6;
+  padding:3rem 1.25rem 4rem;display:flex;justify-content:center}
+main{width:100%;max-width:760px}
+a.back{color:var(--gold);text-decoration:none;font-size:.9rem}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:900;letter-spacing:-.03em;line-height:1;margin:1rem 0 .6rem}
+h1 span{color:var(--gold)}
+p.lead{color:var(--muted);margin-bottom:2rem;max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin:0 0 2.25rem}
+.card{border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:#0b0b11}
+.card .k{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+.card .v{font-size:1.65rem;font-weight:900;margin-top:.15rem}
+.pos{color:#4ade80} .neg{color:#f87171}
+h2{font-size:1.05rem;font-weight:900;margin:2rem 0 .75rem;letter-spacing:-.01em}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .25rem;border-bottom:1px solid var(--line)}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:1rem}
+footer p{margin-bottom:.5rem}
+code{color:#c7c7d1;font-size:.8rem}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← El Anti-Tipster</a>
+  <h1>Récord <span>verificado</span></h1>
+  <p class="lead">Cada pick que publica un tipster de Liga MX se guarda, se califica contra el resultado oficial
+  y se queda aquí para siempre. Sin borrar los malos. Sin cuotas inventadas. Una unidad por pick.</p>
+
+  <div class="grid">
+    <div class="card"><div class="k">Picks calificados</div><div class="v">63</div></div>
+    <div class="card"><div class="k">Aciertos / fallos</div><div class="v"><span class="pos">35</span> / <span class="neg">28</span></div></div>
+    <div class="card"><div class="k">Unidades</div><div class="v neg">−0,74 u</div></div>
+    <div class="card"><div class="k">ROI</div><div class="v neg">-1,2 %</div></div>
+    <div class="card"><div class="k">Tipsters auditados</div><div class="v">19</div></div>
+    <div class="card"><div class="k">Fuentes públicas</div><div class="v">7</div></div>
+  </div>
+
+  <h2>Por mercado</h2>
+  <table>
+    <thead><tr><th>Mercado</th><th class="num">Picks</th><th class="num">Unidades</th></tr></thead>
+    <tbody>
+      <tr><td>Altas/bajas</td><td class="num">16</td><td class="num neg">−0,54</td></tr>
+      <tr><td>Resultado (1X2)</td><td class="num">14</td><td class="num pos">+3,47</td></tr>
+      <tr><td>Ambos anotan</td><td class="num">14</td><td class="num neg">−2,28</td></tr>
+      <tr><td>Combinada</td><td class="num">8</td><td class="num neg">−0,73</td></tr>
+      <tr><td>Otros mercados</td><td class="num">5</td><td class="num neg">−3,15</td></tr>
+      <tr><td>Doble oportunidad</td><td class="num">4</td><td class="num pos">+0,79</td></tr>
+      <tr><td>Hándicap asiático</td><td class="num">1</td><td class="num pos">+0,70</td></tr>
+      <tr><td>Ganador</td><td class="num">1</td><td class="num pos">+1,00</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Cómo se mide</h2>
+  <p class="lead">Periodo: 2026-09-06 a 2026-12-04 (fecha del partido). Se toman los picks de publicaciones
+  públicas (X y sitios de pronósticos), se les asigna una unidad y se califican con el marcador oficial.
+  Los mercados de medio tiempo, tarjetas o goleadores no se califican como totales de partido: se marcan
+  como no calificables. Los picks marcados como duplicados se cuentan una sola vez.</p>
+
+  <footer>
+    <p>Muestra chica: 63 picks. Un ROI de este tamaño todavía no distingue suerte de habilidad —
+    el número que importa llegará con cientos de picks y con la cuota de cierre de cada uno
+    (el backfill de cuotas de cierre sigue en curso y no se usa todavía en este récord).</p>
+    <p>Sin afiliados, sin enlaces de apuestas, sin promesas de dinero. Este sitio no te vende picks:
+    audita a quien sí lo hace.</p>
+    <p>Datos: <code>data/tipsters/picks.jsonl</code> · regenerado 2026-12-05T01:44:25+00:00 UTC por
+    <code>scripts/tipsters/render_record.py</code></p>
+  </footer>
+</main>
+</body>
+</html>
