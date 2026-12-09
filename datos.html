@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datos curiosos — El Anti-Tipster</title>
+<meta name="description" content="Estadísticas de 10 mercados de Champions League y Liga MX, calculadas de una muestra de 498 partidos. Un número por tarjeta, con su fuente.">
+<link rel="canonical" href="https://antitipster.albto.me/datos.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="El Anti-Tipster">
+<meta property="og:title" content="Datos curiosos — El Anti-Tipster">
+<meta property="og:description" content="Goles, empates, BTTS y localía con números reales de Champions League y Liga MX.">
+<meta property="og:url" content="https://antitipster.albto.me/datos.html">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050508;--ink:#f0f0f5;--muted:#8a8a96;--gold:#f5a623;--line:#1d1d26}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.6;padding:3rem 1.25rem 4rem;display:flex;justify-content:center}
+main{width:100%;max-width:1040px}
+a.back{color:var(--gold);text-decoration:none;font-size:.9rem}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:900;letter-spacing:-.03em;line-height:1;margin:1rem 0 .6rem}
+h1 span{color:var(--gold)}
+p.lead{color:var(--muted);margin-bottom:2rem;max-width:60ch}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;margin:0 0 2rem}
+figure{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0b0b11}
+figure img{display:block;width:100%;height:auto}
+figcaption{padding:.85rem 1rem 1.1rem}
+figcaption .k{font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;color:var(--gold)}
+figcaption .t{font-weight:900;margin-top:.2rem}
+figcaption .d{color:#c7c7d1;font-size:.86rem;margin-top:.35rem;white-space:pre-line}
+figcaption .s{color:var(--muted);font-size:.74rem;margin-top:.5rem}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:1rem}
+footer p{margin-bottom:.5rem}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPGYKQ6Z9B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');</script>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← El Anti-Tipster</a>
+  <h1>Datos <span>curiosos</span></h1>
+  <p class="lead">Un número por tarjeta, calculado de partidos reales de Champions League y Liga MX.
+  Cada tarjeta dice de dónde sale el dato y cuántos partidos lo sostienen. No es una promesa: es lo que ya pasó.</p>
+  <div class="gallery">
+    <figure>
+      <img src="assets/datos/2026-12-09/01-ucl-goles-por-partido.png" alt="Champions League · 498 partidos: 3.34 goles por partido en Champions" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions League · 498 partidos</div>
+        <div class="t">3.34 goles por partido en Champions</div>
+        <div class="d">El partido promedio de Champions tiene 3.34 goles.
+El mercado de goles vive aquí, no en el 1X2.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv, 2023-2026) · Muestra: 498 partidos</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/02-real-madrid-over.png" alt="Champions League · Real Madrid: 78% de sus partidos de Champions pasan 2.5" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions League · Real Madrid</div>
+        <div class="t">78% de sus partidos de Champions pasan 2.5</div>
+        <div class="d">32 de 41 partidos del Madrid en Champions
+tuvieron 3 goles o más.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv, 2023-2026) · Muestra: 41 partidos del Real Madrid CF</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/03-arsenal-defensa.png" alt="Champions League · Arsenal: 0.69 goles en contra por partido" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions League · Arsenal</div>
+        <div class="t">0.69 goles en contra por partido</div>
+        <div class="d">El Arsenal promedia 0.69 goles recibidos:
+el mercado de 'menos de 2.5' nace de aquí.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv, 2023-2026) · Muestra: 36 partidos del Arsenal FC</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/04-empates-ucl-vs-ligamx.png" alt="Champions vs Liga MX: 16.7% de los partidos de Champions son empate" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions vs Liga MX</div>
+        <div class="t">16.7% de los partidos de Champions son empate</div>
+        <div class="d">En Liga MX 1 de cada 4 partidos termina nivel (26.0%);
+en Champions solo 16.7%. El empate se paga distinto.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv + espn_liga_mx_historical.csv) · Muestra: 498 UCL + 697 Liga MX</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/05-ligamx-goles.png" alt="Liga MX · 697 partidos: 2.80 goles por partido en Liga MX" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Liga MX · 697 partidos</div>
+        <div class="t">2.80 goles por partido en Liga MX</div>
+        <div class="d">Casi la mitad de los partidos de Liga MX (46.1%)
+termina con 2 goles o menos.</div>
+        <div class="s">Fuente: ESPN feed (espn_liga_mx_historical.csv, 2023-2024) · Muestra: 697 partidos</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/06-cruz-azul-over.png" alt="Liga MX · Cruz Azul: 55% de sus partidos pasan de 2.5 goles" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Liga MX · Cruz Azul</div>
+        <div class="t">55% de sus partidos pasan de 2.5 goles</div>
+        <div class="d">45 de 82 partidos de Cruz Azul llegaron a 3 goles.
+Es el perfil de equipo que abre el marcador.</div>
+        <div class="s">Fuente: ESPN feed (espn_liga_mx_historical.csv, 2023-2024) · Muestra: 82 partidos del Cruz Azul</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/07-chivas-over.png" alt="Liga MX · Guadalajara: 41% de sus partidos pasan de 2.5 goles" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Liga MX · Guadalajara</div>
+        <div class="t">41% de sus partidos pasan de 2.5 goles</div>
+        <div class="d">Solo 34 de 83 partidos de Chivas llegaron a 3 goles:
+59% terminó con 2 o menos.</div>
+        <div class="s">Fuente: ESPN feed (espn_liga_mx_historical.csv, 2023-2024) · Muestra: 83 partidos del Guadalajara</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/08-america-goles.png" alt="Liga MX · América: 172 goles a favor en 92 partidos" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Liga MX · América</div>
+        <div class="t">172 goles a favor en 92 partidos</div>
+        <div class="d">El América promedia 1.87 goles por partido:
+el equipo que más produce en la muestra.</div>
+        <div class="s">Fuente: ESPN feed (espn_liga_mx_historical.csv, 2023-2024) · Muestra: 92 partidos del América</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/09-btts-comparado.png" alt="Champions vs Liga MX: 56.6% de los partidos de Champions: ambos anotan" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions vs Liga MX</div>
+        <div class="t">56.6% de los partidos de Champions: ambos anotan</div>
+        <div class="d">En Champions 56.6% de los partidos anotan los dos;
+en Liga MX 55.1%. Diferencia de 1.5 puntos.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv + espn_liga_mx_historical.csv) · Muestra: 498 UCL + 697 Liga MX</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-09/10-local-visitante.png" alt="Champions League · 498 partidos: 49.8% de los partidos los gana el equipo local" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Champions League · 498 partidos</div>
+        <div class="t">49.8% de los partidos los gana el equipo local</div>
+        <div class="d">La localía en Champions vale 16.3 puntos sobre el visitante.
+En Liga MX la ventaja es de 16.4 puntos.</div>
+        <div class="s">Fuente: ESPN feed (champions_league.csv, 2023-2026) · Muestra: 498 partidos</div>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="lead">¿Quieres el mismo número para otro equipo o mercado? Escríbenos y lo calculamos
+  igual: muestra declarada, fuente nombrada y nada inventado.</p>
+  <footer>
+    <p>Las tarjetas se generan con un script (<code>enkaliente/scripts/datos_curiosos.py</code>) desde los
+    archivos de resultados; nadie escribe los números a mano.</p>
+    <p>Las estadísticas describen partidos ya jugados. Ningún número garantiza un resultado futuro.</p>
+    <p><strong style="color:#e5484d">+18 · Juega con responsabilidad</strong></p>
+    <p><a href="./" style="color:#f5a623">← Volver al inicio</a> · <a href="./record.html" style="color:#f5a623">Récord verificado</a></p>
+  </footer>
+</main>
+</body>
+</html>
