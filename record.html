@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="Récord verificado — El Anti-Tipster">
 <meta name="twitter:description" content="83 picks auditados de tipsters de Liga MX: 47 aciertos, 36 fallos, -1,595 unidades.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Récord verificado — El Anti-Tipster","url":"https://antitipster.albto.me/record.html","inLanguage":"es-MX","dateModified":"2026-12-09T19:44:33+00:00","isPartOf":{"@type":"WebSite","name":"El Anti-Tipster","url":"https://antitipster.albto.me/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Récord verificado — El Anti-Tipster","url":"https://antitipster.albto.me/record.html","inLanguage":"es-MX","dateModified":"2026-12-10T02:23:35+00:00","isPartOf":{"@type":"WebSite","name":"El Anti-Tipster","url":"https://antitipster.albto.me/"}}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -126,6 +126,39 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
   <p class="note">A / F = aciertos / fallos. Una unidad por pick, al momio que el tipster publicó.
   El nombre lleva a la publicación pública de donde salieron los picks.</p>
 
+  <h2 id="nuestras-probabilidades">Nuestras probabilidades</h2>
+  <p class="lead">El modelo propio —Poisson con decaimiento temporal— publica sus probabilidades
+  <strong>antes del inicio</strong> y cada una se califica con el marcador oficial, con el mismo criterio
+  que aplicamos a los tipsters. Si el modelo falla, la fila se queda con el fallo a la vista.</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Partido</th><th class="num">Local</th><th class="num">Empate</th><th class="num">Visita</th>
+    <th class="num">+2,5 goles</th><th class="num">Resultado</th></tr></thead>
+    <tbody>
+      <tr><td class="who">Cruz Azul vs Guadalajara<br><span class="dates">2026-12-11 · Liga MX</span></td><td class="num">47 %</td><td class="num">26 %</td><td class="num">27 %</td><td class="num">47 %</td><td class="num wl">pendiente</td></tr>
+      <tr><td class="who">Guadalajara vs Cruz Azul<br><span class="dates">2026-12-14 · Liga MX</span></td><td class="num">43 %</td><td class="num">26 %</td><td class="num">30 %</td><td class="num">47 %</td><td class="num wl">pendiente</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Backtest sobre 382 partidos de Liga MX: Brier <strong>0,5982</strong> contra 0,6377 de la línea base ingenua (menos es mejor). El favorito del modelo acertó 50,5 % de las veces.</p>
+
+  <h2 id="calibracion">Calibración del modelo</h2>
+  <p class="lead">Cuando el modelo daba a un favorito una probabilidad en esta banda, ¿qué tan seguido ganó?
+  Del backtest de Liga MX (temporada de prueba nunca vista por el ajuste):</p>
+  <table>
+    <thead><tr><th>Probabilidad del favorito</th><th class="num">Partidos</th><th class="num">Ganó el favorito</th></tr></thead>
+    <tbody>
+      <tr><td>20 – 40 %</td><td class="num">74</td><td class="num">45 %</td></tr>
+      <tr><td>40 – 60 %</td><td class="num">258</td><td class="num">45 %</td></tr>
+      <tr><td>60 – 80 %</td><td class="num">50</td><td class="num">86 %</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Las bandas se leen tal cual: cuando el modelo daba 20–40 %, el favorito ganó 45 %; cuando daba 60–80 %, ganó 86 %. La banda media (258 partidos) apenas se separa del volado.</p>
+  <p class="note"><strong>No es consejo de apuesta; son probabilidades de un modelo propio.</strong>
+  Cada fila se registra con fecha anterior al inicio y se califica sola con <code>predict.py settle</code>.
+  Muestra chica: 0 partidos calificados hasta hoy — el número que importa crece cada semana.</p>
+
   <h2 id="como-se-mide">Cómo se mide</h2>
   <p class="lead">Periodo: 2026-09-06 a 2026-12-07 (fecha del partido). Se toman los picks de publicaciones
   públicas (X y sitios de pronósticos), se les asigna una unidad y se califican con el marcador oficial.
@@ -133,7 +166,7 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
   como no calificables. Los picks marcados como duplicados se cuentan una sola vez.</p>
 
   <p class="lead"><strong>Correcciones:</strong> si eres tipster y un pick tuyo está mal contado, escribe a
-  <a href="mailto:antitipster@albto.me">antitipster@albto.me</a> con la liga a tu publicación. Se revisa contra el post y el marcador;
+  <a href="mailto:hi@albto.me">hi@albto.me</a> con la liga a tu publicación. Se revisa contra el post y el marcador;
   si el error es nuestro, la fila se corrige y la corrección se anota aquí con su fecha. Ningún pick se borra:
   se corrige a la vista.</p>
 
@@ -143,7 +176,7 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
     (el backfill de cuotas de cierre sigue en curso y no se usa todavía en este récord).</p>
     <p>Sin afiliados, sin enlaces de apuestas, sin promesas de dinero. Este sitio no te vende picks:
     audita a quien sí lo hace.</p>
-    <p>Datos: <code>data/tipsters/picks.jsonl</code> · regenerado 2026-12-09T19:44:33+00:00 UTC por
+    <p>Datos: <code>data/tipsters/picks.jsonl</code> + <code>data/predictions.jsonl</code> · regenerado 2026-12-10T02:23:35+00:00 UTC por
     <code>scripts/tipsters/render_record.py</code></p>
   </footer>
 </main>
