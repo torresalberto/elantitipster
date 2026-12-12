@@ -31,6 +31,13 @@ figcaption .k{font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;colo
 figcaption .t{font-weight:900;margin-top:.2rem}
 figcaption .d{color:#c7c7d1;font-size:.86rem;margin-top:.35rem;white-space:pre-line}
 figcaption .s{color:var(--muted);font-size:.74rem;margin-top:.5rem}
+h2{font-size:clamp(1.4rem,4vw,2rem);font-weight:900;letter-spacing:-.02em;margin:2.75rem 0 .3rem}
+.sub{color:var(--muted);font-size:.9rem;margin-bottom:1.3rem;max-width:62ch}
+.embeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-bottom:1.25rem}
+.embeds .frame{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0b0b11}
+.embeds iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.embeds .cap{padding:.6rem .9rem .85rem;font-size:.8rem;color:var(--muted)}
+.embeds .cap strong{color:var(--ink)}
 footer{margin-top:2.5rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:1rem}
 footer p{margin-bottom:.5rem}
 </style>
@@ -145,11 +152,64 @@ En Liga MX la ventaja es de 16.4 puntos.</div>
       </figcaption>
     </figure>
   </div>
+  <h2 id="agulla">Datos de Andrés Agulla</h2>
+  <p class="sub">Tres números que Agulla dio al aire, verificados contra la prensa antes de publicarlos.
+  Se citan como dato de mercado; ninguna de sus frases se reproduce completa.</p>
+  <div class="gallery">
+    <figure>
+      <img src="assets/datos/2026-12-11/01-agulla-mexico-inaugural.png" alt="Mundial 2026: México ganó 2-0 el partido inaugural a Sudáfrica" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Mundial 2026 · partido inaugural</div>
+        <div class="t">México gana el partido inaugural 2-0</div>
+        <div class="d">Quiñones al 8' y Jiménez al 66'. México abrió 3 Mundiales
+y los 3 como local (1970, 1986, 2026).</div>
+        <div class="s">Fuente: Andrés Agulla, video del 11 jun 2026 · verificado en ESPN y AS · Muestra: México 2-0 Sudáfrica, 11 jun 2026</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-11/02-agulla-isak-record.png" alt="Mercado: 170 millones de dólares por Alexander Isak" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Mercado · récord inglés</div>
+        <div class="t">170 millones de dólares por Isak</div>
+        <div class="d">El récord real de la Premier fue 20 M USD mayor que la oferta
+que se filtró por Julián Álvarez. Una cifra filtrada también negocia.</div>
+        <div class="s">Fuente: Andrés Agulla, video del 9 jun 2026 · verificado en LA Times y Reuters · Muestra: traspaso de Isak, 1 sep 2025</div>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="assets/datos/2026-12-11/03-agulla-mourinho-clausula.png" alt="Banquillo: 15 millones de euros de cláusula por Mourinho" width="1080" height="1350" loading="lazy">
+      <figcaption>
+        <div class="k">Banquillo · cláusula de rescisión</div>
+        <div class="t">15 millones de euros por Mourinho</div>
+        <div class="d">El Real Madrid pagó la cláusula al Benfica; contrato hasta 2029,
+anunciado el 10 de junio de 2026.</div>
+        <div class="s">Fuente: Andrés Agulla, video del 8 jun 2026 · verificado en EFE y La Nación · Muestra: cláusula de Mourinho, 10 jun 2026</div>
+      </figcaption>
+    </figure>
+  </div>
   <p class="lead">¿Quieres el mismo número para otro equipo o mercado? Escríbenos y lo calculamos
   igual: muestra declarada, fuente nombrada y nada inventado.</p>
+  <h2 id="ultimos-partidos">Últimos partidos</h2>
+  <p class="sub">Los resúmenes oficiales de la jornada, en el reproductor de YouTube: el video se queda
+  en el canal que lo produjo, no lo alojamos ni lo re-subimos.</p>
+  <div class="embeds">
+    <div class="frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/qgi4s4Fp3NM" title="Cruz Azul vs Chivas — Final ida Apertura 2026 (TUDN)" loading="lazy" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      <div class="cap"><strong>Cruz Azul vs Chivas</strong> · Final ida, Apertura 2026 (2-1)<br>Video oficial de TUDN México</div>
+    </div>
+    <div class="frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/1psIlGTfue0" title="Cruz Azul 2-1 Chivas — resumen extendido, Final ida Liga MX (TV Azteca Deportes)" loading="lazy" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      <div class="cap"><strong>Cruz Azul 2-1 Chivas</strong> · resumen extendido de la final ida<br>Video oficial de TV Azteca Deportes</div>
+    </div>
+    <div class="frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/LQB1Ctzrwsk" title="Barcelona vs Manchester City — Champions League jornada 6 (TUDN USA)" loading="lazy" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      <div class="cap"><strong>Barcelona vs Manchester City</strong> · Champions, jornada 6 de la fase de liga<br>Video oficial de TUDN USA</div>
+    </div>
+  </div>
   <footer>
-    <p>Las tarjetas se generan con un script (<code>enkaliente/scripts/datos_curiosos.py</code>) desde los
-    archivos de resultados; nadie escribe los números a mano.</p>
+    <p>Las tarjetas se generan con un script (<code>enkaliente/scripts/datos_curiosos.py</code>,
+    <code>enkaliente/scripts/agulla_datos.py</code>) desde los archivos de resultados o las
+    transcripciones verificadas; nadie escribe los números a mano.</p>
     <p>Las estadísticas describen partidos ya jugados. Ningún número garantiza un resultado futuro.</p>
     <p><strong style="color:#e5484d">+18 · Juega con responsabilidad</strong></p>
     <p><a href="./" style="color:#f5a623">← Volver al inicio</a> · <a href="./record.html" style="color:#f5a623">Récord verificado</a></p>
