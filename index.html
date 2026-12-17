@@ -19,9 +19,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://antitipster.albto.me/og-1200x630.png">
 <meta name="twitter:site" content="@elantitipster">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#050508;--ink:#f0f0f5;--muted:#888;--gold:#f5a623;--gold2:#ffd700}
+.brandbar{position:fixed;top:14px;left:18px;z-index:100;display:block;line-height:0}
+.brandbar img{display:block;height:34px;width:auto}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-snap-type:y mandatory}
 body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overflow-x:hidden}
@@ -107,6 +113,8 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
 <body>
 
 <div class="progress" id="progress"></div>
+
+<a class="brandbar" href="/" aria-label="El Anti-Tipster"><img src="/brand/logo-reversed.svg" alt="El Anti-Tipster" height="34"></a>
 
 <!-- Fixed CTA — always visible, glow intensifies -->
 <div class="fixed-cta">
