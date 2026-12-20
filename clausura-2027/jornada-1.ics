@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//El Anti-Tipster//Liga MX J1//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Liga MX - Clausura 2027 - Jornada 1
+BEGIN:VEVENT
+UID:c27j1-atl-qro@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+SUMMARY:Liga MX · Atlante vs. Querétaro
+LOCATION:Banorte
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#atl-qro
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-ats-leo@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270109T030000Z
+DTEND:20270109T050000Z
+SUMMARY:Liga MX · Atlas vs. León
+LOCATION:Jalisco
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#ats-leo
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-jua-caz@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270109T030000Z
+DTEND:20270109T050000Z
+SUMMARY:Liga MX · Juárez vs. Cruz Azul
+LOCATION:Olímpico Benito Juárez
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#jua-caz
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-slp-pum@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270109T230000Z
+DTEND:20270110T010000Z
+SUMMARY:Liga MX · San Luis vs. Pumas
+LOCATION:Libertad Financiera
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#slp-pum
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-tig-san@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+SUMMARY:Liga MX · Tigres vs. Santos
+LOCATION:Universitario
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#tig-san
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-ame-nec@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+SUMMARY:Liga MX · América vs. Necaxa
+LOCATION:Banorte
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#ame-nec
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-tij-gdl@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270110T030000Z
+DTEND:20270110T050000Z
+SUMMARY:Liga MX · Tijuana vs. Chivas
+LOCATION:Caliente
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#tij-gdl
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-tol-pue@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+SUMMARY:Liga MX · Toluca vs. Puebla
+LOCATION:Nemesio Diez
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#tol-pue
+END:VEVENT
+BEGIN:VEVENT
+UID:c27j1-pac-mty@antitipster.albto.me
+DTSTAMP:20261220T204500Z
+DTSTART:20270111T020000Z
+DTEND:20270111T040000Z
+SUMMARY:Liga MX · Pachuca vs. Monterrey
+LOCATION:Hidalgo
+DESCRIPTION:Hora sujeta a cambios. Duración estimada de dos horas.
+TRANSP:TRANSPARENT
+URL:https://antitipster.albto.me/clausura-2027/jornada-1.html#pac-mty
+END:VEVENT
+END:VCALENDAR
