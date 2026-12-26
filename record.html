@@ -22,7 +22,7 @@
 <meta name="twitter:title" content="Récord verificado — El Anti-Tipster">
 <meta name="twitter:description" content="110 picks auditados de tipsters de Liga MX: 69 aciertos, 41 fallos, 8,43 unidades.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Récord verificado — El Anti-Tipster","url":"https://antitipster.albto.me/record.html","inLanguage":"es-MX","dateModified":"2026-12-25T15:40:37+00:00","isPartOf":{"@type":"WebSite","name":"El Anti-Tipster","url":"https://antitipster.albto.me/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Récord verificado — El Anti-Tipster","url":"https://antitipster.albto.me/record.html","inLanguage":"es-MX","dateModified":"2026-12-26T14:39:35+00:00","isPartOf":{"@type":"WebSite","name":"El Anti-Tipster","url":"https://antitipster.albto.me/"}}
 </script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -60,6 +60,9 @@ p.note{color:var(--muted);font-size:.8rem;margin:.6rem 0 0}
 footer{margin-top:2.5rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:1rem}
 footer p{margin-bottom:.5rem}
 code{color:#c7c7d1;font-size:.8rem}
+figure.hero-chart{margin:0 0 1.8rem}
+figure.hero-chart img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#0b0b11}
+figure.hero-chart figcaption{color:var(--muted);font-size:.8rem;margin-top:.6rem}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CPGYKQ6Z9B"></script>
 <script>
@@ -151,6 +154,11 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
   <strong>antes del inicio</strong> y cada una se califica con el marcador oficial, con el mismo criterio
   que aplicamos a los tipsters. Si el modelo falla, la fila se queda con el fallo a la vista.</p>
 
+  <figure class="hero-chart">
+    <img src="assets/hero-modelo-vs-mercado.png" alt="Modelo vs mercado en 1.636 partidos de Liga MX: la cuota de cierre gana en RPS (0,2027 contra 0,2175), log-loss (1,0017 contra 1,0633) y Brier (0,5988 contra 0,6375)" width="1200" height="675" loading="lazy">
+    <figcaption>Contra la cuota de cierre (Pinnacle) en los mismos 1.636 partidos de la ventana del backtest: RPS 0,2027 vs 0,2175 · log-loss 1,0017 vs 1,0633 · Brier 0,5988 vs 0,6375. Más bajo es mejor: el modelo todavía no le gana al mercado, y se publica igual.</figcaption>
+  </figure>
+
   <div class="scroll">
   <table>
     <thead><tr><th>Partido</th><th class="num">Local</th><th class="num">Empate</th><th class="num">Visita</th>
@@ -196,7 +204,7 @@ gtag('js',new Date());gtag('config','G-CPGYKQ6Z9B');
     (el backfill de cuotas de cierre sigue en curso y no se usa todavía en este récord).</p>
     <p>Sin afiliados, sin enlaces de apuestas, sin promesas de dinero. Este sitio no te vende picks:
     audita a quien sí lo hace.</p>
-    <p>Datos: <code>data/tipsters/picks.jsonl</code> + <code>data/predictions.jsonl</code> · regenerado 2026-12-25T15:40:37+00:00 UTC por
+    <p>Datos: <code>data/tipsters/picks.jsonl</code> + <code>data/predictions.jsonl</code> · regenerado 2026-12-26T14:39:35+00:00 UTC por
     <code>scripts/tipsters/render_record.py</code></p>
   </footer>
 </main>
